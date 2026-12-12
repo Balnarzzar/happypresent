@@ -91,6 +91,7 @@ h1, h2, h3 { line-height: 1.12; letter-spacing: -0.01em; }
 .privacy p { max-width: 40em; opacity: .85; }
 .privacy a { color: inherit; }
 .facts { display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0; padding: 0; list-style: none; }
+.privacy .fine { font-size: 14px; opacity: .6; margin-top: 28px; }
 .facts li { padding: 8px 16px; border-radius: 999px; border: 1.5px solid currentColor; font-weight: 600; }
 
 /* Footer */
