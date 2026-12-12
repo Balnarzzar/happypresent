@@ -4,42 +4,137 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Happy Present: Gift Planner</title>
-  <meta name="description" content="Geburtstage, Geschenkideen, Wunschlisten und Wichteln – für Familie und Freunde.">
+  <meta name="description" content="iPhone-App für Geburtstage, Geschenkideen und Wunschlisten. Erinnert rechtzeitig, merkt sich Ideen und was schon verschenkt wurde. Ohne Konto, ohne Werbung.">
   <link rel="icon" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-  <header class="app">
-    <img src="icon.png" alt="App-Symbol von Happy Present">
-    <div>
-      <h1>Happy Present</h1>
-      <p>Gift Planner · Birthdays, Gifts &amp; Wishes</p>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="./"><img src="icon.png" alt="">Happy Present</a>
+      <nav>
+        <a href="#funktionen">Funktionen</a>
+        <a href="#wunschliste">Wunschliste</a>
+        <a href="support.html">Hilfe</a>
+      </nav>
     </div>
-  </header>
 
-  <nav>
-    <a href="support.html">Hilfe &amp; Kontakt</a>
-    <a href="datenschutz.html">Datenschutz</a>
-  </nav>
-
-  <p>Happy Present erinnert dich an die Geburtstage und besonderen Tage deiner Liebsten – und hilft dir, rechtzeitig das passende Geschenk zu finden.</p>
-
-  <div class="card">
-    <ul>
-      <li><strong>Geburtstage &amp; Anlässe</strong> – auch Hochzeitstage, Jubiläen und Kinder ohne eigenen Kontakt, mit Erinnerungen.</li>
-      <li><strong>Geschenkideen</strong> – mit Link, Preis und Bild, direkt aus Safari oder einer Shop-App gemerkt.</li>
-      <li><strong>Meine Wünsche</strong> – eigene Wunschliste zum Teilen.</li>
-      <li><strong>Besorgt &amp; verschenkt</strong> – wer hat was besorgt, was kam gut an.</li>
-      <li><strong>Gemeinsame Liste</strong> – mit Partner:in teilen, was ihr gemeinsam plant; Überraschungen bleiben privat.</li>
-      <li><strong>Wichteln</strong> – Lose ziehen, jede Person erfährt nur ihr eigenes.</li>
-      <li><strong>Einladungen</strong> – Feiern festhalten, auch per Foto der Einladungskarte.</li>
-    </ul>
+    <div class="hero-grid">
+      <div>
+        <h1>Wer hat wann Geburtstag, und was schenken wir?</h1>
+        <p>Happy Present ist eine iPhone-App für die Geburtstage deiner Familie und Freunde. Sie erinnert dich rechtzeitig, hebt Geschenkideen auf und weiß noch, was du letztes Jahr verschenkt hast.</p>
+        <p>Deine Daten bleiben auf deinem iPhone und in deiner eigenen iCloud.</p>
+        <span class="status">Gerade im Test über TestFlight, bald im App Store</span>
+      </div>
+      <div class="phones">
+        <div class="phone"><img src="img/upcoming.jpg" width="506" height="1100" alt="Startseite der App: Mama hat heute Geburtstag, darunter Finns Feier und die nächsten Geburtstage"></div>
+        <div class="phone"><img src="img/gifts.jpg" width="506" height="1100" alt="Geschenke-Übersicht mit eigener Wunschliste, Wichteln und den nächsten Personen samt Interessen"></div>
+      </div>
+    </div>
   </div>
+</header>
 
-  <p class="note">Kein Konto, keine Werbung, kein Tracking. Deine Daten bleiben auf deinen Geräten und in deiner privaten iCloud – geteilt wird nur, was du selbst freigibst.</p>
+<main>
+  <section class="band first" id="funktionen">
+    <div class="wrap">
+      <h2>Was die App kann</h2>
+      <p class="lead">Die Bilder zeigen die echte App mit ausgedachten Beispielpersonen.</p>
 
-  <footer>© 2026 Daniel Trussert</footer>
+      <div class="feature">
+        <div class="phone"><img src="img/calendar.jpg" width="506" height="1100" alt="Monatskalender Dezember mit markierten Geburtstagen und einer Feier" loading="lazy"></div>
+        <div>
+          <h3>Geburtstage und andere Anlässe</h3>
+          <p>Geburtstage holst du aus deinen Kontakten oder trägst sie selbst ein, auch für Kinder, die keinen eigenen Kontakt haben. Hochzeitstage und Jubiläen gehen genauso.</p>
+          <ul>
+            <li>Erinnerungen mit Vorlauf und Uhrzeit, die du selbst festlegst</li>
+            <li>Kalender als Monat oder ganzes Jahr, farbig nach Familie, Freunden und Kollegen</li>
+            <li>Auf Wunsch ein eigener Kalender in der Kalender-App und ein Widget für den Homescreen</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="feature flip">
+        <div class="phone"><img src="img/people.jpg" width="506" height="1100" alt="Personenliste, nach Buchstaben gegliedert, mit Filtern für Favoriten und Familie" loading="lazy"></div>
+        <div>
+          <h3>Was du über die Leute weißt</h3>
+          <p>Zu jeder Person kannst du dir notieren, was beim Schenken hilft: Interessen, Kleidergrößen und was gar nicht geht. Familien und Paare fasst die App zusammen, Kinder hängen an ihren Eltern.</p>
+          <p>So steht zum Beispiel direkt da, dass Sabrina Größe M trägt und keine Duftkerzen mag.</p>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div class="phone"><img src="img/gifts.jpg" width="506" height="1100" alt="Geschenke-Übersicht mit dem zuletzt verschenkten Geschenk je Person" loading="lazy"></div>
+        <div>
+          <h3>Geschenkideen und was schon verschenkt ist</h3>
+          <p>Siehst du in Safari oder einer Shop-App etwas Passendes, teilst du es direkt an Happy Present. Link, Preis und Bild werden übernommen.</p>
+          <ul>
+            <li>Ideen pro Person, mit Anlass und Status: Idee, besorgt, verschenkt</li>
+            <li>„Zuletzt“ zeigt, was die Person beim letzten Mal bekommen hat</li>
+            <li>Du kannst festhalten, ob ein Geschenk gut ankam</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band soft" id="wunschliste">
+    <div class="wrap">
+      <h2>Die eigene Wunschliste als Link</h2>
+      <p class="lead">Du trägst deine Wünsche in der App ein und schickst Familie und Freunden einen Link. Die öffnen ihn im Browser, ohne App und ohne Anmeldung.</p>
+      <div class="steps">
+        <div class="step"><b>Etwas aussuchen</b><span>Wer etwas schenken will, tippt auf „Reservieren“ oder „Gekauft“. Den eigenen Namen dazuzuschreiben ist freiwillig.</span></div>
+        <div class="step"><b>Keine doppelten Geschenke</b><span>Ein vergebener Wunsch verschwindet für alle anderen von der Liste. So kauft niemand dasselbe zweimal.</span></div>
+        <div class="step"><b>Die Überraschung bleibt</b><span>Du siehst in der App nur „Vergeben“. Wer was schenkt, erfährst du erst, wenn du es ausdrücklich aufdeckst.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h2>Und außerdem</h2>
+      <div class="more">
+        <div>
+          <h3>Gemeinsam planen</h3>
+          <p>Lade deine Partnerin oder deinen Partner zu einer gemeinsamen Liste ein. Was eine Überraschung für die andere Person sein soll, bleibt privat.</p>
+        </div>
+        <div>
+          <h3>Wichteln</h3>
+          <p>Teilnehmende auswählen und losen. Jede Person bekommt eine eigene Nachricht, in der nur ihr Los steht. Paare ziehen sich auf Wunsch nicht gegenseitig.</p>
+        </div>
+        <div>
+          <h3>Einladungen</h3>
+          <p>Feiern mit Datum, Uhrzeit und Ort festhalten. Von einer fotografierten Einladungskarte liest die App die Angaben selbst ab, direkt auf dem iPhone.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band privacy">
+    <div class="wrap">
+      <h2>Deine Daten gehören dir</h2>
+      <ul class="facts">
+        <li>Kein Konto</li>
+        <li>Keine Werbung</li>
+        <li>Kein Tracking</li>
+      </ul>
+      <p>Alles, was du einträgst, liegt auf deinen Geräten und in deiner privaten iCloud. Auf unserem Server landet nur deine Wunschliste, und auch nur dann, wenn du sie selbst als Link veröffentlichst. Details stehen in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+    </div>
+  </section>
 </main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Daniel Trussert</span>
+    <nav>
+      <a href="support.html">Hilfe &amp; Kontakt</a>
+      <a href="datenschutz.html">Datenschutz</a>
+      <a href="impressum.html">Impressum</a>
+    </nav>
+  </div>
+</footer>
+
 </body>
 </html>
